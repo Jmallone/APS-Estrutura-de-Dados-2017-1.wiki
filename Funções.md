@@ -1,5 +1,5 @@
 # Para Usuários
-### -Criar um Disco:
+
 
 ###  `Disco* disco_cria(char* nome, unsigned long tamanho);`
 
