@@ -2,8 +2,8 @@
 
 Aqui está listada algumas funções que meu programa é capaz de fazer.
 
-O objetivo desta APS (Atividade Pratica Supervisionada) consiste em simular um Gerenciador de Memoria, aonde você usuário, irá importar um arquivo de qualquer tipo, e gravara os bits em um "Disco" criado.
-Este 'Disco' contem um ponteiro de array do tipo Void, aonde os bits irão ficar alocados.
+> O objetivo desta APS (Atividade Pratica Supervisionada) consiste em simular um Gerenciador de Memoria, aonde você usuário, irá importar um arquivo de qualquer tipo, e gravara os bits em um "Disco" criado.
+> Este 'Disco' contem um ponteiro de array do tipo Void, aonde os bits irão ficar alocados.
 
 **O programa tem as funções:**
 - Criar um disco;
