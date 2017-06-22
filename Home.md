@@ -11,4 +11,8 @@ Aqui está listada algumas funções que meu programa é capaz de fazer.
 - Exportar esse arquivo alocado;
 - Deletar esse arquivo do Disco.
 
+![Esquema Abstrato](https://lh5.googleusercontent.com/guVYiqL0WFG-N_0nmPJe54xTNX3l7JXQyoyE-yHceu7vGnWXv0IKeoD0H1sD1NzgDT-qY97urFHMOKY=w1366-h633-rw)
+
+
+
 
