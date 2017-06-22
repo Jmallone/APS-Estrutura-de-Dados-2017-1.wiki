@@ -16,7 +16,7 @@ Aqui está listada algumas funções que meu programa é capaz de fazer.
 A figura acima representa o esquema abstrato de como os dados estão sendo tratados.
 Note que foi usado um conceito de [https://pt.wikipedia.org/wiki/Lista_duplamente_ligada](Lista Duplamente Encadeada) em Livre, Arquivos, e Setores dentro da struct de Arquivos.
 
-No menu a direita você achará a opção de funções, espero que goste!
+No menu a direita você achará a algumas funções, espero que goste!
 
 :) 
 
