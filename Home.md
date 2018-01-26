@@ -11,10 +11,10 @@ Aqui está listada algumas funções que meu programa é capaz de fazer.
 - Exportar esse arquivo alocado;
 - Deletar esse arquivo do Disco.
 
-![Esquema Abstrato](https://lh5.googleusercontent.com/guVYiqL0WFG-N_0nmPJe54xTNX3l7JXQyoyE-yHceu7vGnWXv0IKeoD0H1sD1NzgDT-qY97urFHMOKY=w1366-h633-rw)
+![Esquema Abstrato](https://github.com/Jmallone/APS-Estrutura-de-Dados-2017-1/blob/master/Template.png?raw=true)
 
 A figura acima representa o esquema abstrato de como os dados estão sendo tratados.
-Note que foi usado um conceito de [https://pt.wikipedia.org/wiki/Lista_duplamente_ligada](Lista Duplamente Encadeada) em Livre, Arquivos, e Setores dentro da struct de Arquivos.
+Note que foi usado um conceito de [Lista Duplamente Encadeada](https://pt.wikipedia.org/wiki/Lista_duplamente_ligada) em Livre, Arquivos, e Setores dentro da struct de Arquivos.
 
 No menu a direita você achará a algumas funções, espero que goste!
 
