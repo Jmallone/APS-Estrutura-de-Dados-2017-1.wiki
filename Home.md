@@ -20,7 +20,5 @@ No menu a direita você achará a algumas funções, espero que goste!
 
 :) 
 
-### Feito com muito S2!
-
 
 
